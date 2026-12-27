@@ -1,0 +1,9 @@
+title: "AI心理分析で読み解く！LINE・メッセージ自動分析＆恋愛ハックプログラミング"
+summary: "AIとPythonスクリプトを用いて、メッセージの文脈や感情トーンを解析し、最適な返信タイミングや距離感をシミュレーションする初心者向け実践プログラム＆プロンプトガイド。"
+topics: ["ai", "python", "automation", "llm", "mbti"]
+published: true
+price: 300
+chapters:
+  - 01-intro
+  - 02-psychology
+  - 03-script
