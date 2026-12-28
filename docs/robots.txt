@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://rotateman69.github.io/rg-rotate-ai-hub/sitemap.xml
