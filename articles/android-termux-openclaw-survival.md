@@ -3,7 +3,7 @@ title: "Android端末とTermuxで自律型AIエージェントを24時間動か�
 emoji: "📱"
 type: "tech"
 topics: ["android", "termux", "openclaw", "automation", "ai"]
-published: true
+published: false
 ---
 
 こんにちは、rotatemanです。

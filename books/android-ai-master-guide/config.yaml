@@ -1,7 +1,7 @@
 title: "Android & Termux AI Agent Master Guide"
 summary: "クラウド費用ゼロ！Android端末とTermuxで自律型AIエージェントを24時間運用し、完全自営化するための実践マスターガイド。"
 topics: ["android", "termux", "ai", "openclaw", "automation"]
-published: true
+published: false
 price: 200
 chapters:
   - 01-intro

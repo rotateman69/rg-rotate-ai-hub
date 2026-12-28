@@ -3,7 +3,7 @@ title: "TermuxでPython自動化スクリプトを安定運用するログロー
 emoji: "🐍"
 type: "tech"
 topics: ["android", "python", "termux", "automation"]
-published: true
+published: false
 ---
 
 ## はじめに

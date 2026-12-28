@@ -3,7 +3,7 @@ title: "TermuxでPythonとLLMを活用した恋愛メッセージ分析ツール
 emoji: "💬"
 type: "tech"
 topics: ["android", "python", "ai"]
-published: true
+published: false
 ---
 
 ## はじめに

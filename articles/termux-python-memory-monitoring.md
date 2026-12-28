@@ -3,7 +3,7 @@ title: "TermuxとPythonで実現する！Android端末のメモリ使用量監�
 emoji: "📊"
 type: "tech"
 topics: ["android", "termux", "python", "automation"]
-published: true
+published: false
 ---
 
 # TermuxとPythonで実現する！Android端末のメモリ使用量監視と自動再起動スクリプト

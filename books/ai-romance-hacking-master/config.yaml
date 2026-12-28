@@ -1,7 +1,7 @@
 title: "AIとPythonで攻略する現代の恋愛・メッセージ分析術"
 summary: "LLMとPythonスクリプトを活用して、LINEやチャットのメッセージの文脈・心理パターン・返信タイミングを分析し、自然な会話のステップを設計する実践プログラム＆プロンプト集。"
 topics: ["ai", "python", "automation", "llm", "psychology"]
-published: true
+published: false
 price: 200
 chapters:
   - 01-intro
