@@ -2,7 +2,7 @@ title: "Android Automation Best Practices"
 summary: "実用的なヒントと回避策で、Android上のAIエージェント運用を最適化します。"
 topics: ["android", "termux", "automation", "best-practices"]
 published: true
-price: 300
+price: 200
 chapters:
   - 01-intro
   - 02-setup
